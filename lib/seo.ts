@@ -76,7 +76,7 @@ export function getSeoMetadata(pageKey: string): Metadata {
     return {
       metadataBase: new URL(baseUrl),
       title: page.title || "DDS Dental Clinic",
-      description: page.description || "Diagnose. Design. Smile.",
+      description: page.description || "Digital Dentistry Specialist",
       keywords: page.keywords || "",
       robots: robotsObj,
       alternates: canonicalUrl ? { canonical: canonicalUrl } : undefined,

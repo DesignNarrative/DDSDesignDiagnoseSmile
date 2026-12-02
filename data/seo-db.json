@@ -4,7 +4,7 @@
       "key": "home",
       "url": "/",
       "title": "DDS Dental Clinic | Expert Care, Beautiful Smiles",
-      "description": "Diagnose. Design. Smile. Experience high-quality dental care in a soothing and sophisticated environment under Dr. Priti Munde.",
+      "description": "Digital Dentistry Specialist. Experience high-quality dental care in a soothing and sophisticated environment under Dr. Priti Munde.",
       "keywords": "dental clinic, dentist Pune, cosmetic dentist, dental implants, teeth whitening, invisible braces",
       "focusKeyword": "dental clinic",
       "searchIntent": "Informational",
@@ -20,11 +20,11 @@
       },
       "social": {
         "ogTitle": "DDS Dental Clinic | Expert Care, Beautiful Smiles",
-        "ogDescription": "Diagnose. Design. Smile.",
+        "ogDescription": "Digital Dentistry Specialist",
         "ogImage": "/images/DDS_logo_whiteeeee.png",
         "twitterCard": "summary_large_image",
         "twitterTitle": "DDS Dental Clinic",
-        "twitterDescription": "Diagnose. Design. Smile."
+        "twitterDescription": "Digital Dentistry Specialist"
       },
       "schema": [
         {
