@@ -7,6 +7,7 @@ import { CheckCircle2 } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import FAQAccordion from "@/components/ui/FAQAccordion";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function OralSurgeryPage() {
   const offerings = [
@@ -267,8 +268,50 @@ export default function OralSurgeryPage() {
             <FAQAccordion items={rightFaqs} className="w-full" />
           </div>
 
+          {/* Pre-Surgical Evaluation & Aftercare Overview */}
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl p-6 border border-border-neutral/30 shadow-sm space-y-2">
+              <h2 className="font-caudex font-bold text-xl text-primary">
+                Surgical Preparation &amp; 3D Assessment
+              </h2>
+              <p className="font-instrument text-sm text-text-dark/85 leading-relaxed">
+                Before an impacted extraction, cyst procedure, or bone augmentation, your dentist reviews your medical history, medications, and digital X-rays or 3D CBCT scans where indicated to plan safe surgical access under appropriate anesthesia.
+              </p>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-border-neutral/30 shadow-sm space-y-2">
+              <h2 className="font-caudex font-bold text-xl text-primary">
+                General Post-Procedure Recovery Care
+              </h2>
+              <p className="font-instrument text-sm text-text-dark/85 leading-relaxed">
+                Rest on the day of surgery, apply external cold compresses if advised, eat soft lukewarm foods, avoid vigorous rinsing or straws during the first 24 hours, and follow your clinic&rsquo;s customized follow-up and hygiene instructions.
+              </p>
+            </div>
+          </div>
+
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Oral surgical procedures often work alongside tooth replacement, gum reshaping, or diagnostic imaging."
+        items={[
+          {
+            title: "Dental Implants Treatment",
+            description: "3D guided titanium and ceramic implants following healing or bone preparation.",
+            href: "/services/dental-implants",
+          },
+          {
+            title: "Gum & Aesthetic Gum Care",
+            description: "Laser gummy smile correction and periodontal tissue management.",
+            href: "/services/gum-aesthetic-gum-care",
+          },
+          {
+            title: "General & Family Dentistry",
+            description: "Routine check-ups and early monitoring of emerging wisdom teeth.",
+            href: "/services/general-dentistry",
+          },
+        ]}
+      />
 
       {/* ── 7. CTA Section ── */}
       <CTABanner />

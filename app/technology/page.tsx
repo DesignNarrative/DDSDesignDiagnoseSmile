@@ -110,6 +110,9 @@ export default function TechnologyPage() {
               State-of-the-Art Dental Technology
             </h1>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed pt-2">
+              Modern dental equipment supports clearer diagnosis, conservative tooth preparation, and greater patient comfort. At DDS Dental Clinic in Pune, our clinical suite brings together 3D CBCT imaging, optical intraoral scanners, CAD/CAM milling, dental magnification microscopes, soft-tissue lasers, and Class B sterilization under one roof.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

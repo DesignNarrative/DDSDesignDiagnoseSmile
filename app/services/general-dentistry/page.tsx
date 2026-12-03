@@ -8,6 +8,7 @@ import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 import { faqs } from "@/lib/data/siteData";
 
 export default function GeneralDentistryPage() {
@@ -247,8 +248,40 @@ export default function GeneralDentistryPage() {
           </div>
 
           <FAQAccordion items={faqs} className="w-full bg-white rounded-2xl p-4 shadow-sm border border-border-neutral/30" />
+
+          {/* Preventive Check-up Guidance */}
+          <div className="mt-10 bg-white rounded-2xl p-8 border border-border-neutral/30 shadow-sm space-y-3">
+            <h2 className="font-caudex font-bold text-xl md:text-2xl text-primary">
+              What to Expect During a Preventive Dental Visit
+            </h2>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed">
+              A routine visit includes a thorough tooth-by-tooth and gum examination, digital diagnostic imaging when clinically needed, gentle ultrasonic scaling to remove tartar buildup, and personalized brushing or sensitivity care advice. Addressing small cavities or early gum inflammation promptly helps protect natural tooth structure for the long term.
+            </p>
+          </div>
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="When a routine evaluation identifies deeper tooth sensitivity, gum changes, or missing teeth, your care plan may connect with these specialties."
+        items={[
+          {
+            title: "Root Canal Treatment",
+            description: "ZEISS microscope-assisted therapy when decay reaches the inner tooth pulp.",
+            href: "/services/micro-endodontics",
+          },
+          {
+            title: "Gum & Aesthetic Gum Care",
+            description: "Targeted periodontal care for bleeding gums, tartar, or receding gumlines.",
+            href: "/services/gum-aesthetic-gum-care",
+          },
+          {
+            title: "Pediatric Dentistry",
+            description: "Gentle preventive dental check-ups, sealants, and cavity care for children.",
+            href: "/services/pediatric-dentistry",
+          },
+        ]}
+      />
 
       {/* ── 7. CTA Section (Same as Home Page) ── */}
       <CTABanner />

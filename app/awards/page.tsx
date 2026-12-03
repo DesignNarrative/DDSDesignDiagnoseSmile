@@ -103,6 +103,17 @@ export default function AwardsPage() {
       {/* ── 3. Timeline Awards Section ── */}
       <section ref={ref} className="py-20 bg-[#FFF8EE]/30">
         <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
+            <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-[#62826B]">
+              CLINICAL EXCELLENCE TIMELINE
+            </span>
+            <h2 className="font-caudex font-bold text-2xl md:text-3xl text-primary">
+              National &amp; Industry Dental Awards (2015–2019)
+            </h2>
+            <p className="font-instrument text-sm md:text-base text-text-dark/80 leading-relaxed">
+              Over 18 years of practice in Pune, DDS Dental Clinic and Dr. Priti Munde have been recognized across national healthcare platforms for clinical interiors, prosthodontics, aesthetic dentistry, and patient-focused care.
+            </p>
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-start">
             {timelineData.map((col, idx) => (
               <motion.div
@@ -155,6 +166,9 @@ export default function AwardsPage() {
               Community Appreciation Awards
             </h2>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/80 leading-relaxed pt-1">
+              Recent honors awarded by academic institutions, women&rsquo;s rights organizations, and social foundations recognizing community health outreach and service in Maharashtra.
+            </p>
           </div>
 
           {/* Cards Grid */}

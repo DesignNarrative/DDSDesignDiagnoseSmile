@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import { z } from "zod";
@@ -324,6 +325,53 @@ Preferred Time Slot: ${selectedTimeSlot}`;
               </form>
             </motion.div>
           )}
+
+          {/* Appointment Booking Overview & Verified Clinic Help */}
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-white border border-border-neutral/60 rounded-2xl p-6 shadow-sm">
+              <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+                1. Choose Treatment &amp; Timing
+              </h2>
+              <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+                Select the dental specialty that best matches your concern along with a morning (10am to 1pm) or afternoon/evening (2pm to 7pm) session from Monday to Saturday.
+              </p>
+            </div>
+            <div className="bg-white border border-border-neutral/60 rounded-2xl p-6 shadow-sm">
+              <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+                2. Share Your Contact Details
+              </h2>
+              <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+                Enter your full name, a 10-digit contact number, and your email address so our Model Colony clinic reception can reach you reliably. Adding a preferred date is optional.
+              </p>
+            </div>
+            <div className="bg-white border border-border-neutral/60 rounded-2xl p-6 shadow-sm">
+              <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+                3. Request Dispatch &amp; WhatsApp
+              </h2>
+              <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+                Submitting your request sends your consultation details to our clinic team and opens WhatsApp (+91 96730 04407) with a pre-filled summary so you can confirm your visit promptly.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 bg-white border border-border-neutral/60 rounded-2xl p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <h2 className="font-caudex font-bold text-base text-primary">
+                Prefer Direct Assistance or Clinic Directions?
+              </h2>
+              <p className="font-instrument text-xs md:text-sm text-text-dark/80 leading-relaxed">
+                DDS Dental Clinic is located at First Floor, Eden Hall, Model Colony, Shivajinagar, Pune – 411016. Call{" "}
+                <a href="tel:+919673004407" className="text-[#62826B] font-semibold hover:underline">
+                  +91 96730 04407
+                </a>{" "}
+                or visit our{" "}
+                <Link href="/contact" className="text-[#62826B] font-semibold hover:underline">
+                  Contact page
+                </Link>{" "}
+                for maps and direct inquiries.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </div>

@@ -7,6 +7,8 @@ import { motion, useInView } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import FAQAccordion from "@/components/ui/FAQAccordion";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function DentalImplantsPage() {
   const ref = useRef(null);
@@ -49,6 +51,25 @@ export default function DentalImplantsPage() {
     "Missing Front Teeth",
     "Broken or Non-Restorable Teeth",
     "Failing Dental Bridges"
+  ];
+
+  const implantFaqs = [
+    {
+      q: "Who is a suitable candidate for dental implants?",
+      a: "Adults with good general health and sufficient jawbone support—or those suitable for preparatory bone grafting—may be considered for implants. A clinical exam and 3D CBCT scan help determine individual eligibility."
+    },
+    {
+      q: "Why is 3D CBCT imaging used during implant planning?",
+      a: "In-house 3D CBCT scans let the clinician evaluate bone volume, sinus anatomy, and nerve pathways prior to surgery, supporting accurate digital planning and implant positioning."
+    },
+    {
+      q: "How long does dental implant healing typically take?",
+      a: "Healing time varies by bone quality, implant site, and whether bone augmentation was required. Osseointegration commonly takes a few months before the final custom crown or bridge is attached."
+    },
+    {
+      q: "How should I care for dental implants after placement?",
+      a: "Gentle post-operative oral hygiene, following dietary guidance during initial healing, daily brushing and interdental cleaning, and routine 6-month dental check-ups help support long-term gum and implant health."
+    }
   ];
 
   return (
@@ -249,6 +270,63 @@ export default function DentalImplantsPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 6B. Implant Planning & Candidate Guidance + FAQs ── */}
+      <section className="py-20 bg-white border-t border-primary/5">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 space-y-14">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="bg-[#FFF8EE]/60 rounded-2xl p-8 border border-border-neutral/40 space-y-3">
+              <h2 className="font-caudex font-bold text-2xl text-primary">
+                Step-by-Step Implant Consultation
+              </h2>
+              <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed">
+                Every implant case starts with a clinical assessment, medical history review, and 3D CBCT diagnostics to evaluate jawbone density and gum health. Based on your scan, your specialist discusses whether a single implant, bridge, or full-arch restoration suits your oral anatomy.
+              </p>
+            </div>
+            <div className="bg-[#FFF8EE]/60 rounded-2xl p-8 border border-border-neutral/40 space-y-3">
+              <h2 className="font-caudex font-bold text-2xl text-primary">
+                Recovery &amp; Long-Term Maintenance
+              </h2>
+              <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed">
+                Following placement, soft foods and prescribed hygiene steps support comfortable gum recovery while the titanium or ceramic post integrates with bone. Once restored with a custom crown, routine professional cleanings protect surrounding tissues.
+              </p>
+            </div>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-10 space-y-3">
+              <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-primary">
+                PATIENT QUESTIONS
+              </span>
+              <h2 className="font-caudex font-bold text-3xl text-primary">
+                Dental Implant FAQs
+              </h2>
+            </div>
+            <FAQAccordion items={implantFaqs} className="w-full" />
+          </div>
+        </div>
+      </section>
+
+      <RelatedTreatments
+        intro="Depending on your diagnostic scan, implant care is often coordinated with pre-implant surgery, routine hygiene, or aesthetic restoration."
+        items={[
+          {
+            title: "Oral Surgery & Pre-Implant Care",
+            description: "Gentle tooth extractions and bone preparation when needed before implant placement.",
+            href: "/services/oral-surgery",
+          },
+          {
+            title: "General & Preventive Dentistry",
+            description: "Foundational gum health checks, scaling, and crown maintenance.",
+            href: "/services/general-dentistry",
+          },
+          {
+            title: "Dental Technology & 3D CBCT",
+            description: "See the Orthophos S CBCT and Primescan tools used for guided planning.",
+            href: "/technology",
+          },
+        ]}
+      />
 
       {/* ── 7. CTA Section (Same as Homepage) ── */}
       <CTABanner />

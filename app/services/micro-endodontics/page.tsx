@@ -8,6 +8,7 @@ import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import InsideTheTooth from "@/components/sections/InsideTheTooth";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function MicroEndodonticsPage() {
   const offerings = [
@@ -308,6 +309,28 @@ export default function MicroEndodonticsPage() {
 
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Saving a natural tooth often finishes with a protective restoration or, when non-restorable, surgical evaluation."
+        items={[
+          {
+            title: "General Dentistry & Crowns",
+            description: "Protective dental crowns and routine exams to safeguard treated molars.",
+            href: "/services/general-dentistry",
+          },
+          {
+            title: "ZEISS Microscope Technology",
+            description: "See the high-magnification optical equipment used during root canal therapy.",
+            href: "/technology",
+          },
+          {
+            title: "Oral Surgery & Apicoectomy",
+            description: "Surgical root-end treatment or extraction options if a tooth cannot be preserved.",
+            href: "/services/oral-surgery",
+          },
+        ]}
+      />
 
       {/* ── 8. CTA Section ── */}
       <CTABanner />

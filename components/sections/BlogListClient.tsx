@@ -39,7 +39,7 @@ export default function BlogListClient({ initialBlogs }: BlogListClientProps) {
       <section className="py-20 bg-[#FFF8EE]/30">
         <div className="max-w-7xl mx-auto px-6">
           {/* Section Header */}
-          <div className="text-center max-w-3xl mx-auto mb-16 flex flex-col items-center space-y-4">
+          <div className="text-center max-w-3xl mx-auto mb-12 flex flex-col items-center space-y-4">
             <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-primary">
               ARTICLES & GUIDES
             </span>
@@ -47,6 +47,16 @@ export default function BlogListClient({ initialBlogs }: BlogListClientProps) {
               Dental Health &amp; Wellness Blog
             </h1>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed pt-2">
+              Welcome to the DDS Dental Clinic education hub, curated by Dr. Priti Munde and our clinical team in Model Colony, Pune. Here we share practical, easy-to-understand guides on everyday oral hygiene, preventive dental check-ups, gum care, orthodontic options, restorative treatments, and maintaining long-term dental wellness for every stage of life.
+            </p>
+            <p className="font-instrument text-xs md:text-sm text-text-muted leading-relaxed">
+              Topics covered include routine preventive care, children&rsquo;s dentistry, microscope-assisted root canal therapy, cosmetic smile design, and dental implants. Browse our published articles below or{" "}
+              <Link href="/services" className="text-[#62826B] font-semibold hover:underline">
+                explore our clinical treatments
+              </Link>{" "}
+              for detailed service information.
+            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

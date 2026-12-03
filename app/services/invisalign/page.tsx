@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown, ShieldCheck, Zap, Heart } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function InvisalignPage() {
   const features = [
@@ -394,6 +395,28 @@ export default function InvisalignPage() {
 
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Explore fixed orthodontic alternatives, digital scanning technology, and finishing smile enhancements."
+        items={[
+          {
+            title: "Orthodontics (Braces & Damon)",
+            description: "Compare Invisalign with ceramic, metal, Damon self-ligating, and lingual braces.",
+            href: "/services/orthodontics",
+          },
+          {
+            title: "Cosmetic Dentistry",
+            description: "Refine tooth shape or shade after alignment with bonding or whitening.",
+            href: "/services/cosmetic-dentistry",
+          },
+          {
+            title: "3D Intraoral Scanners",
+            description: "View our Primescan and 3Shape scanners used for mould-free digital impressions.",
+            href: "/technology",
+          },
+        ]}
+      />
 
       {/* ── 8. CTA Section ── */}
       <CTABanner />

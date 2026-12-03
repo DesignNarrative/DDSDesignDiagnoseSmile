@@ -23,5 +23,14 @@ export default function BlogPage() {
     activeBlogs = blogPosts;
   }
 
-  return <BlogListClient initialBlogs={activeBlogs} />;
+  const serializedBlogs = activeBlogs.map((b: any) => ({
+    id: b.id || b.slug,
+    slug: b.slug,
+    title: b.title,
+    date: b.date,
+    image: b.image,
+    excerpt: b.excerpt,
+  }));
+
+  return <BlogListClient initialBlogs={serializedBlogs} />;
 }

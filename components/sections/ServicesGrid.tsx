@@ -34,10 +34,16 @@ export default function ServicesGrid() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="font-caudex font-bold text-2xl md:text-3xl text-center text-primary mb-12 max-w-3xl mx-auto leading-snug"
+          className="font-caudex font-bold text-2xl md:text-3xl text-center text-primary mb-4 max-w-3xl mx-auto leading-snug"
         >
           Complete Dental Care for Your Family –
         </motion.h1>
+        <p className="font-instrument text-sm md:text-base text-text-dark/80 text-center max-w-2xl mx-auto mb-10 leading-relaxed">
+          From routine dental check-ups and children&rsquo;s dentistry to microscope-assisted root canals, Invisalign aligners, and 3D guided dental implants, explore our specialized treatments in Pune or{" "}
+          <Link href="/services" className="text-[#62826B] font-semibold hover:underline">
+            view all services
+          </Link>.
+        </p>
 
         {/* Carousel row */}
         <div className="flex items-center gap-3 md:gap-5 justify-center">

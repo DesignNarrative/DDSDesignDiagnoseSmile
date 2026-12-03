@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { Clock, MapPin, Phone, Mail, Send } from "lucide-react";
 import { z } from "zod";
@@ -126,7 +127,7 @@ Message: ${formState.message}`;
                 We are always ready to help <br />you and answer your questions.
               </h1>
               <p className="font-instrument text-sm text-text-dark/85 leading-relaxed">
-                Whether you have a question, a suggestion, or just want to say hello, this is the place to do it. Please fill out the form below with your details and message, and we'll get back to you as soon as possible.
+                Whether you have a question about general dental check-ups, cosmetic dentistry, root canal care, Invisalign, or dental implants, our clinic team in Model Colony, Shivajinagar, Pune is here to assist you. Reach us directly by phone, email, WhatsApp, or by submitting the inquiry form alongside your preferred message.
               </p>
             </div>
 
@@ -299,6 +300,38 @@ Message: ${formState.message}`;
             )}
           </motion.div>
 
+        </div>
+
+        {/* Helpful Visiting & Enquiry Information */}
+        <div className="max-w-7xl mx-auto px-6 md:px-12 mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white rounded-2xl p-6 border border-border-neutral/30 shadow-sm">
+            <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+              Treatment &amp; Consultation Enquiries
+            </h2>
+            <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+              Submitting the contact form sends your enquiry to our clinic desk and opens WhatsApp so you can discuss general dentistry, cosmetic veneers, implants, braces, or pediatric visits directly.
+            </p>
+          </div>
+          <div className="bg-white rounded-2xl p-6 border border-border-neutral/30 shadow-sm">
+            <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+              Scheduling an Appointment
+            </h2>
+            <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+              Ready to select a specific service and time slot? Use our online{" "}
+              <Link href="/book" className="text-[#62826B] font-semibold hover:underline">
+                appointment booking form
+              </Link>{" "}
+              or call +91 96730 04407 during clinic hours (Monday to Saturday, 10am to 7pm).
+            </p>
+          </div>
+          <div className="bg-white rounded-2xl p-6 border border-border-neutral/30 shadow-sm">
+            <h2 className="font-caudex font-bold text-lg text-primary mb-2">
+              Visiting Our Model Colony Clinic
+            </h2>
+            <p className="font-instrument text-sm text-text-dark/80 leading-relaxed">
+              DDS Dental Clinic is situated on the First Floor, Eden Hall in Model Colony, Shivajinagar, Pune – 411016. Use the interactive Google Map below for step-by-step navigation to the studio.
+            </p>
+          </div>
         </div>
       </section>
 

@@ -8,6 +8,7 @@ import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import BeforeAfterSlider from "@/components/ui/BeforeAfterSlider";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function GumAestheticCarePage() {
   const offerings = [
@@ -327,6 +328,28 @@ export default function GumAestheticCarePage() {
 
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Healthy gums provide the structural foundation for natural teeth, aesthetic veneers, and dental implants."
+        items={[
+          {
+            title: "Cosmetic Dentistry",
+            description: "Pair balanced gum contours with Digital Smile Design or ceramic veneers.",
+            href: "/services/cosmetic-dentistry",
+          },
+          {
+            title: "Additional Specialized Care",
+            description: "Discover soft-tissue laser dentistry for gentle, minimally invasive gum care.",
+            href: "/services/additional-specialized-care",
+          },
+          {
+            title: "Dental Implants",
+            description: "Ensure healthy gum support before and after tooth replacement therapy.",
+            href: "/services/dental-implants",
+          },
+        ]}
+      />
 
       {/* ── 8. CTA Section ── */}
       <CTABanner />

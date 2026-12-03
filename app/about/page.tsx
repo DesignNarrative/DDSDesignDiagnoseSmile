@@ -212,9 +212,12 @@ export default function AboutPage() {
       <section className="py-16 bg-[#FFF8EE] border-t border-b border-primary/5">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           
-          <h2 className="font-caudex font-bold text-2xl md:text-3xl text-primary text-center mb-12">
-            Fellowships & Diplomas
+          <h2 className="font-caudex font-bold text-2xl md:text-3xl text-primary text-center mb-4">
+            Fellowships &amp; Diplomas
           </h2>
+          <p className="font-instrument text-sm md:text-base text-text-dark/80 text-center max-w-2xl mx-auto mb-12 leading-relaxed">
+            Continuous postgraduate training across aesthetic dentistry, micro-endodontics, and dental laser science keeps our clinical protocols aligned with international standards.
+          </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
             {diplomas.map((item, idx) => (
@@ -438,6 +441,9 @@ export default function AboutPage() {
               Why Patients Trust DDS?
             </h2>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/80 leading-relaxed pt-1">
+              From dedicated consultation suites and hospital-grade Class B sterilization to in-house CAD/CAM milling and 3D diagnostics, every detail at our Shivajinagar studio supports safe, unrushed dental care.
+            </p>
           </div>
 
           {/* Reasons Grid (4x2 layout) */}

@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function AdditionalSpecializedCarePage() {
   const offerings = [
@@ -330,6 +331,28 @@ export default function AdditionalSpecializedCarePage() {
 
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Our specialized diagnostics, sedation options, and laser protocols integrate seamlessly with cosmetic and restorative dentistry."
+        items={[
+          {
+            title: "Explore Dental Technology",
+            description: "Learn about our Orthophos S CBCT, Indilase Laser, and Zoom Whitening systems.",
+            href: "/technology",
+          },
+          {
+            title: "Cosmetic Dentistry",
+            description: "Combine clinical teeth whitening with veneers or Digital Smile Design.",
+            href: "/services/cosmetic-dentistry",
+          },
+          {
+            title: "Oral Surgery",
+            description: "Comfortable surgical care supported by in-house 3D imaging and sedation.",
+            href: "/services/oral-surgery",
+          },
+        ]}
+      />
 
       {/* ── 8. CTA Section ── */}
       <CTABanner />

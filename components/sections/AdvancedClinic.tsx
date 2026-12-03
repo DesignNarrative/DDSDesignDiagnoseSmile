@@ -60,8 +60,11 @@ export default function AdvancedClinic() {
             </h3>
 
             {/* Description */}
-            <p className="font-instrument text-text-dark text-sm leading-relaxed mb-6 max-w-xl">
-              At DDS, we don&apos;t just treat teeth — we craft smiles with the precision of technology and the warmth of genuine care.
+            <p className="font-instrument text-text-dark text-sm leading-relaxed mb-4 max-w-xl">
+              At DDS Dental Clinic in Model Colony, Shivajinagar, Pune, we combine clinical expertise with digital precision and a calm, welcoming studio environment.
+            </p>
+            <p className="font-instrument text-text-dark/85 text-sm leading-relaxed mb-6 max-w-xl">
+              Led by Dr. Priti Munde (BDS), our practice integrates in-house 3D CBCT imaging, ZEISS microscope magnification, and digital intraoral scanning so every diagnosis, smile design, and treatment plan is transparent, conservative, and tailored to your comfort.
             </p>
 
             {/* Features List */}

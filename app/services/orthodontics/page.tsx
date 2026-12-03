@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function OrthodonticsPage() {
   const offerings = [
@@ -313,6 +314,28 @@ export default function OrthodonticsPage() {
 
         </div>
       </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Compare removable clear aligners, pediatric jaw screening, and post-orthodontic aesthetic refinements."
+        items={[
+          {
+            title: "Invisalign Clear Aligners",
+            description: "Dedicated guide to certified Invisalign aligner therapy for adults and teens.",
+            href: "/services/invisalign",
+          },
+          {
+            title: "Pediatric Dentistry",
+            description: "Early oral habit guidance and space monitoring for growing children.",
+            href: "/services/pediatric-dentistry",
+          },
+          {
+            title: "Cosmetic Dentistry",
+            description: "Composite edge bonding or whitening after orthodontic alignment is complete.",
+            href: "/services/cosmetic-dentistry",
+          },
+        ]}
+      />
 
       {/* ── 7. CTA Section ── */}
       <CTABanner />

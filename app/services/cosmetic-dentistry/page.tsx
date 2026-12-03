@@ -6,6 +6,8 @@ import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import BeforeAfterSlider from "@/components/ui/BeforeAfterSlider";
+import FAQAccordion from "@/components/ui/FAQAccordion";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
 
@@ -51,6 +53,25 @@ export default function CosmeticDentistryPage() {
     "Old or Discolored Fillings",
     "Smile Makeover Requirements",
     "Lack of Smile Confidence"
+  ];
+
+  const cosmeticFaqs = [
+    {
+      q: "What happens during a Digital Smile Design consultation?",
+      a: "Your dentist evaluates tooth alignment, enamel shade, gum symmetry, and facial proportions using digital scans and photography so you can review aesthetic options before treatment starts."
+    },
+    {
+      q: "How do porcelain veneers differ from composite bonding?",
+      a: "Composite bonding uses tooth-colored resin sculpted directly in the clinic for minor chips or small gaps, while porcelain veneers are custom-crafted ceramic shells designed in a lab or via CEREC CAD/CAM for broader aesthetic changes."
+    },
+    {
+      q: "Should teeth and gums be healthy before cosmetic treatment?",
+      a: "Yes. Any active tooth decay, gum inflammation, or bite issues are addressed first so cosmetic restorations sit on a stable, healthy foundation."
+    },
+    {
+      q: "How do I care for cosmetic veneers or bonded teeth?",
+      a: "Brushing twice daily with non-abrasive toothpaste, flossing gently, avoiding biting hard objects like ice or pens, and attending regular check-ups help preserve surface luster and margins."
+    }
   ];
 
   const beforeAfterSliders = [
@@ -309,6 +330,54 @@ export default function CosmeticDentistryPage() {
 
         </div>
       </section>
+
+      {/* ── 6B. Consultation Guidance & Cosmetic FAQs ── */}
+      <section className="py-20 bg-[#FFF8EE]/50 border-t border-primary/5">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 space-y-14">
+          <div className="max-w-4xl mx-auto bg-white rounded-2xl p-8 border border-border-neutral/40 shadow-sm space-y-3 text-center">
+            <h2 className="font-caudex font-bold text-2xl md:text-3xl text-primary">
+              Personalized Aesthetic Planning &amp; Enamel Preservation
+            </h2>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed">
+              Thoughtful cosmetic dentistry balances aesthetics with long-term tooth health. Following a thorough oral exam and intraoral scan, Dr. Priti Munde recommends conservative options—such as composite bonding, teeth whitening, clear aligners, or ceramic veneers—tailored to your natural facial features and oral condition.
+            </p>
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-10 space-y-3">
+              <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-[#62826B]">
+                COMMON QUESTIONS
+              </span>
+              <h2 className="font-caudex font-bold text-3xl text-primary">
+                Cosmetic Dentistry FAQs
+              </h2>
+            </div>
+            <FAQAccordion items={cosmeticFaqs} className="w-full" />
+          </div>
+        </div>
+      </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="Cosmetic smile goals often pair naturally with tooth alignment, gum contouring, or in-clinic whitening."
+        items={[
+          {
+            title: "Invisalign Clear Aligners",
+            description: "Align crowded or gapped teeth discreetly before or alongside aesthetic smile design.",
+            href: "/services/invisalign",
+          },
+          {
+            title: "Gum & Aesthetic Gum Care",
+            description: "Laser gum depigmentation and gummy smile contouring for balanced tooth proportions.",
+            href: "/services/gum-aesthetic-gum-care",
+          },
+          {
+            title: "Additional Specialized Care",
+            description: "Explore Zoom in-office teeth whitening and soft-tissue laser options.",
+            href: "/services/additional-specialized-care",
+          },
+        ]}
+      />
 
       {/* ── 7. CTA Section ── */}
       <CTABanner />

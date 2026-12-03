@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
@@ -132,6 +133,9 @@ export default function GalleryPage() {
               Smile Transformation Gallery
             </h1>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed pt-2">
+              Explore photographs and clinical video clips from DDS Dental Clinic in Model Colony, Pune. This gallery highlights our dental treatment workflows, smile transformation documentation, consultation rooms, digital scanning stations, and patient lounge facilities designed for comfortable care.
+            </p>
           </div>
 
           {/* Photos & Videos Toggle Button */}
@@ -174,16 +178,23 @@ export default function GalleryPage() {
                       whileHover={{ y: -8, scale: 1.02 }}
                       transition={{ duration: 0.25 }}
                       key={i}
-                      className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-border-neutral bg-white transition-shadow duration-300 cursor-pointer"
+                      className="rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-border-neutral bg-white transition-shadow duration-300 cursor-pointer flex flex-col"
                     >
-                      <Image
-                        src={img.src}
-                        alt={img.alt}
-                        fill
-                        className="object-cover"
-                        style={img.objectPosition ? { objectPosition: img.objectPosition } : undefined}
-                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                      />
+                      <div className="relative aspect-[4/3] w-full overflow-hidden">
+                        <Image
+                          src={img.src}
+                          alt={img.alt}
+                          fill
+                          className="object-cover"
+                          style={img.objectPosition ? { objectPosition: img.objectPosition } : undefined}
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        />
+                      </div>
+                      <div className="px-4 py-3 bg-white border-t border-border-neutral/20 text-center">
+                        <span className="font-instrument text-xs font-semibold text-primary">
+                          {img.alt}
+                        </span>
+                      </div>
                     </motion.div>
                   ))}
                 </AnimatePresence>
@@ -273,6 +284,12 @@ export default function GalleryPage() {
               Happy Celebrity Patients
             </h2>
             <div className="w-16 h-1 bg-primary rounded-full"></div>
+            <p className="font-instrument text-sm md:text-base text-text-dark/80 leading-relaxed pt-1">
+              Snapshots of patients and public figures who have visited Dr. Priti Munde at DDS Dental Clinic for preventive, cosmetic, and restorative dental consultations. Interested in a personal evaluation?{" "}
+              <Link href="/book" className="text-[#62826B] font-semibold hover:underline">
+                Schedule an appointment
+              </Link>.
+            </p>
           </div>
 
           {/* Celebrity Grid */}

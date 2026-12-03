@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import { Phone, Clock, Mail } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
 import ContactInfoBar from "@/components/sections/ContactInfoBar";
+import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function PediatricDentistry() {
   const services = [
@@ -249,6 +250,42 @@ export default function PediatricDentistry() {
           </div>
         </div>
       </section>
+
+      {/* Parent Visit Preparation Section */}
+      <section className="py-14 bg-[#FFF8EE]/50 border-t border-primary/5">
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="bg-white rounded-2xl p-8 border border-border-neutral/30 shadow-sm space-y-3">
+            <h2 className="font-caudex font-bold text-2xl text-primary">
+              Preparing Your Child for a Positive Dental Visit
+            </h2>
+            <p className="font-instrument text-sm md:text-base text-text-dark/85 leading-relaxed">
+              Scheduling morning check-ups when children are rested, speaking positively about counting teeth, and bringing younger patients for early familiarity visits help reduce anxiety. Routine preventive monitoring also allows our team to track jaw growth, baby-tooth spacing, and brushing habits comfortably as your child grows.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <RelatedTreatments
+        bgClass="bg-white"
+        intro="As children transition from primary teeth to permanent teeth, early alignment screening and family preventive visits support healthy development."
+        items={[
+          {
+            title: "Orthodontics & Invisalign First",
+            description: "Early jaw growth guidance and clear aligner screening around age 7 and above.",
+            href: "/services/orthodontics",
+          },
+          {
+            title: "General & Family Dentistry",
+            description: "Preventive cleanings, fillings, and check-ups for teens, parents, and grandparents.",
+            href: "/services/general-dentistry",
+          },
+          {
+            title: "Our Dental Health Blog",
+            description: "Read practical articles on preventive check-ups and children's oral health.",
+            href: "/blog",
+          },
+        ]}
+      />
 
       {/* 7. CTA Section */}
       <CTABanner />

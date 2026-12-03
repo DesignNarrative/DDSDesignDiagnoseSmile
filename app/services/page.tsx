@@ -87,10 +87,13 @@ export default function ServicesPage() {
     <div className="flex flex-col min-h-screen">
       {/* Text-only Header (no banner image, matches requested text) */}
       <section className="pt-32 pb-12 px-6 bg-[#62826B]/10 border-b border-border-neutral text-center">
-        <div className="max-w-4xl mx-auto flex flex-col items-center justify-center">
+        <div className="max-w-4xl mx-auto flex flex-col items-center justify-center space-y-4">
           <h1 className="font-caudex font-bold text-4xl md:text-5xl text-primary leading-tight">
             Dental Solutions Tailored for You
           </h1>
+          <p className="font-instrument text-sm md:text-base text-text-dark/80 max-w-2xl leading-relaxed">
+            At DDS Dental Clinic in Model Colony, Pune, our treatments span preventive family care, cosmetic smile design, microscope-assisted endodontics, Invisalign aligners, orthodontics, dental implants, oral surgery, periodontics, and pediatric dentistry. Select any specialty below to explore what each treatment involves.
+          </p>
         </div>
       </section>
 
@@ -124,6 +127,32 @@ export default function ServicesPage() {
               </motion.div>
             );
           })}
+        </div>
+
+        {/* Integrated Planning & Technology Overview */}
+        <div className="mt-14 bg-[#FFF8EE] rounded-[24px] border border-border-neutral/60 p-8 md:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-2xl">
+            <h2 className="font-caudex font-bold text-2xl text-primary">
+              Digital Diagnostics Before Every Treatment Plan
+            </h2>
+            <p className="font-instrument text-sm md:text-base text-text-dark/80 leading-relaxed">
+              Every patient begins with a clear clinical evaluation using in-house 3D CBCT imaging, digital intraoral scanners, and ZEISS microscope visualization where indicated, helping you understand your options before treatment begins.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 flex-shrink-0">
+            <Link
+              href="/technology"
+              className="border border-[#62826B] text-[#62826B] hover:bg-[#62826B] hover:text-white font-instrument text-sm font-semibold px-6 py-3 rounded-xl transition-all duration-200"
+            >
+              Explore Technology
+            </Link>
+            <Link
+              href="/about"
+              className="border border-primary text-primary hover:bg-primary hover:text-white font-instrument text-sm font-semibold px-6 py-3 rounded-xl transition-all duration-200"
+            >
+              Meet Dr. Priti Munde
+            </Link>
+          </div>
         </div>
       </section>
 
