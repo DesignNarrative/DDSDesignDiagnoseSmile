@@ -72,32 +72,6 @@ export default function GumAestheticCarePage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-      
-      {/* ── 1. Header Banner Section ── */}
-      <section className="relative w-full overflow-hidden bg-[#FFF8EE]">
-        {/* Desktop / Laptop Banner (2046x768) */}
-        <div className="hidden md:block relative w-full aspect-[2048/768] min-h-[360px]">
-          <Image
-            src="/images/banners/periodontics-pc.webp"
-            alt="Periodontics and Gum Care at DDS"
-            fill
-            className="object-cover object-center"
-            priority
-            sizes="100vw"
-          />
-        </div>
-        {/* Mobile Banner (1163x1353) */}
-        <div className="block md:hidden relative w-full aspect-[1163/1353] min-h-[300px]">
-          <Image
-            src="/images/banners/periodontics-mob.webp"
-            alt="Periodontics and Gum Care at DDS"
-            fill
-            className="object-cover object-center"
-            priority
-            sizes="100vw"
-          />
-        </div>
-      </section>
 
       {/* ── 2. Contact Info Bar ── */}
       <ContactInfoBar />

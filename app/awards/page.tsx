@@ -69,20 +69,9 @@ export default function AwardsPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-      {/* ── 1. Awards & Recognitions Banner ── */}
-      <section className="relative w-full aspect-[6836/3535] min-h-[280px] sm:min-h-[360px] pt-16 sm:pt-20 overflow-hidden flex items-center bg-[#380920]">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/images/image_45.jpg"
-            alt="Awards & Recognitions"
-            fill
-            className="object-cover object-center"
-            priority
-          />
-          <div className="absolute inset-0 bg-black/40" />
-        </div>
-
-        <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full text-center">
+      {/* ── 1. Awards & Recognitions Header (Text-only, no banner image) ── */}
+      <section className="py-12 md:py-16 px-6 bg-[#FFF8EE] border-b border-border-neutral text-center">
+        <div className="max-w-7xl mx-auto md:px-12 w-full">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -90,8 +79,8 @@ export default function AwardsPage() {
             transition={{ duration: 0.8 }}
             className="flex flex-col items-center justify-center space-y-4 max-w-3xl mx-auto"
           >
-            <h1 className="font-caudex font-bold text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-white leading-tight">
-              Awards &<br />Recognitions
+            <h1 className="font-caudex font-bold text-3xl sm:text-4xl md:text-5xl text-primary leading-tight">
+              Awards &amp;<br />Recognitions
             </h1>
           </motion.div>
         </div>

@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Clock, MapPin, Phone, Mail, Send } from "lucide-react";
@@ -83,32 +82,6 @@ Message: ${formState.message}`;
 
   return (
     <div className="flex flex-col min-h-screen">
-      
-      {/* ── 1. Header Banner Section ── */}
-      <section className="relative w-full overflow-hidden bg-[#FFF8EE]">
-        {/* Desktop / Laptop Banner (2048x768) */}
-        <div className="hidden md:block relative w-full aspect-[2048/768] min-h-[360px]">
-          <Image
-            src="/images/banners/contact-luxury-pc.webp"
-            alt="Luxury Dental Clinic Contact Reception"
-            fill
-            className="object-cover object-center"
-            priority
-            sizes="100vw"
-          />
-        </div>
-        {/* Mobile Banner (1162x1353) */}
-        <div className="block md:hidden relative w-full aspect-[1163/1353] min-h-[300px]">
-          <Image
-            src="/images/banners/contact-modern-mob.webp"
-            alt="Modern Dental Clinic Contact Reception"
-            fill
-            className="object-cover object-center"
-            priority
-            sizes="100vw"
-          />
-        </div>
-      </section>
 
       {/* ── 2. Info & Form Section ── */}
       <section className="py-20 bg-[#FFF8EE] border-t border-primary/5">

@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import CTABanner from "@/components/sections/CTABanner";
 import { ArrowLeft, CalendarDays } from "lucide-react";
@@ -45,23 +44,9 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
   return (
     <div className="flex flex-col min-h-screen">
       
-      {/* ── 1. Header Banner Section ── */}
-      <section className="relative w-full h-[70vh] md:h-[80vh] min-h-[450px] overflow-hidden flex items-center bg-[#FFF8EE]">
-        {/* Background Image */}
-        <div className="absolute inset-0 z-0">
-          <Image
-            src={post.image || "/images/blog_banner_73696.jpg"}
-            alt={post.title}
-            fill
-            className="object-cover object-center"
-            priority
-          />
-          {/* Dark overlay for white text readability */}
-          <div className="absolute inset-0 bg-black/45" />
-        </div>
-
-        {/* Content Container */}
-        <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full text-center md:text-left">
+      {/* ── 1. Article Header (Text-only, no banner image) ── */}
+      <section className="py-12 md:py-16 bg-[#FFF8EE] border-b border-border-neutral">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 w-full text-center md:text-left">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -70,22 +55,22 @@ export default function BlogDetailClient({ post }: BlogDetailClientProps) {
           >
             <Link
               href="/blog"
-              className="inline-flex items-center gap-1.5 text-white/80 hover:text-white transition-colors text-xs font-semibold uppercase tracking-wider mb-2 font-instrument"
+              className="inline-flex items-center gap-1.5 text-primary/80 hover:text-primary transition-colors text-xs font-semibold uppercase tracking-wider mb-2 font-instrument"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Back to Blogs
             </Link>
-            <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-white/90">
+            <span className="font-montserrat font-bold text-xs uppercase tracking-widest text-[#62826B]">
               BLOG ARTICLE
             </span>
-            <h1 className="font-caudex font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white leading-tight">
+            <h1 className="font-caudex font-bold text-3xl sm:text-4xl md:text-5xl text-primary leading-tight">
               {post.title}
             </h1>
-            <div className="flex items-center space-x-2 text-white/80 font-instrument text-sm pt-2">
-              <CalendarDays className="w-4 h-4 text-cream" />
+            <div className="flex items-center space-x-2 text-text-dark/80 font-instrument text-sm pt-2">
+              <CalendarDays className="w-4 h-4 text-primary" />
               <span>Published on: {post.date}</span>
               {post.author && (
                 <>
-                  <span className="text-white/40">•</span>
+                  <span className="text-text-dark/40">•</span>
                   <span>By {post.author}</span>
                 </>
               )}
