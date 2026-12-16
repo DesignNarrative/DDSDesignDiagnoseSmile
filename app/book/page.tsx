@@ -47,20 +47,28 @@ export default function BookPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!selectedService || !selectedTimeSlot) return;
-    setErrors({});
+    const fieldErrors: { [key: string]: string } = {};
+    if (!selectedService) {
+      fieldErrors.service = "Please select a service to continue.";
+    }
+    if (!selectedTimeSlot) {
+      fieldErrors.timeSlot = "Please select a preferred time slot to continue.";
+    }
 
     const result = bookingSchema.safeParse(formData);
     if (!result.success) {
-      const fieldErrors: { [key: string]: string } = {};
       result.error.issues.forEach((err) => {
         if (err.path[0]) {
           fieldErrors[err.path[0] as string] = err.message;
         }
       });
+    }
+
+    if (Object.keys(fieldErrors).length > 0) {
       setErrors(fieldErrors);
       return;
     }
+    setErrors({});
 
     // 1. Dispatch booking details to dr.pritimunde@gmail.com
     try {
@@ -165,7 +173,10 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                       <button
                         key={service}
                         type="button"
-                        onClick={() => setSelectedService(service)}
+                        onClick={() => {
+                          setSelectedService(service);
+                          if (errors.service) setErrors((prev) => ({ ...prev, service: "" }));
+                        }}
                         className={`font-instrument text-sm font-medium px-4 py-3 rounded-[11px] border-2 transition-all duration-200 text-center ${
                           selectedService === service
                             ? "bg-primary text-white border-primary shadow-sm"
@@ -176,7 +187,11 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                       </button>
                     ))}
                   </div>
-                  {!selectedService && (
+                  {errors.service ? (
+                    <p className="font-instrument text-xs text-red-500">
+                      {errors.service}
+                    </p>
+                  ) : !selectedService && (
                     <p className="font-instrument text-xs text-text-muted">
                       Please select a service to continue.
                     </p>
@@ -191,7 +206,10 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-md">
                     <button
                       type="button"
-                      onClick={() => setSelectedTimeSlot("10am to 1pm")}
+                      onClick={() => {
+                        setSelectedTimeSlot("10am to 1pm");
+                        if (errors.timeSlot) setErrors((prev) => ({ ...prev, timeSlot: "" }));
+                      }}
                       className={`font-instrument text-sm font-medium px-4 py-3 rounded-[11px] border-2 transition-all duration-200 text-center ${
                         selectedTimeSlot === "10am to 1pm"
                           ? "bg-primary text-white border-primary shadow-sm"
@@ -202,7 +220,10 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                     </button>
                     <button
                       type="button"
-                      onClick={() => setSelectedTimeSlot("2pm to 7pm")}
+                      onClick={() => {
+                        setSelectedTimeSlot("2pm to 7pm");
+                        if (errors.timeSlot) setErrors((prev) => ({ ...prev, timeSlot: "" }));
+                      }}
                       className={`font-instrument text-sm font-medium px-4 py-3 rounded-[11px] border-2 transition-all duration-200 text-center ${
                         selectedTimeSlot === "2pm to 7pm"
                           ? "bg-primary text-white border-primary shadow-sm"
@@ -212,7 +233,11 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                       2pm to 7pm
                     </button>
                   </div>
-                  {!selectedTimeSlot && (
+                  {errors.timeSlot ? (
+                    <p className="font-instrument text-xs text-red-500">
+                      {errors.timeSlot}
+                    </p>
+                  ) : !selectedTimeSlot && (
                     <p className="font-instrument text-xs text-text-muted">
                       Please select a preferred time slot to continue.
                     </p>
@@ -317,8 +342,7 @@ Preferred Time Slot: ${selectedTimeSlot}`;
                 {/* Submit */}
                 <button
                   type="submit"
-                  disabled={!selectedService || !selectedTimeSlot}
-                  className="bg-primary hover:bg-primary-deep disabled:bg-border-neutral disabled:cursor-not-allowed text-white font-instrument font-semibold text-sm px-8 py-4 rounded-[11px] transition-all duration-200 hover:scale-[1.02] self-start"
+                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument font-semibold text-sm px-8 py-4 rounded-[11px] transition-all duration-200 shadow-md hover:scale-[1.02] cursor-pointer self-start"
                 >
                   Book an Appointment
                 </button>
