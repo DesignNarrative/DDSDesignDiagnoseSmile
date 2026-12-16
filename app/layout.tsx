@@ -175,8 +175,7 @@ export default function RootLayout({
         )}
 
         <Navbar />
-        {/* Padding top to offset the fixed navbar */}
-        <main className="flex-grow pt-[80px]">
+        <main className="flex-grow">
           {children}
         </main>
         <Footer />

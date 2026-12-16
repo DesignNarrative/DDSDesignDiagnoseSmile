@@ -58,7 +58,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#380920] shadow-md py-4`}
+      className="sticky top-0 z-50 w-full transition-all duration-300 bg-[#380920] shadow-md py-4"
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* LOGO */}
@@ -189,7 +189,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-[#380920] border-t border-white/10"
+            className="lg:hidden absolute top-full left-0 right-0 bg-[#380920] border-t border-white/10 shadow-lg"
           >
             <div className="px-6 py-4 flex flex-col space-y-4">
               {navLinks.map((link) => {
