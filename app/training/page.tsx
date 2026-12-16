@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { BookOpen, Microscope, Cpu, Sparkles, ArrowRight } from "lucide-react";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import CTABanner from "@/components/sections/CTABanner";
 
 export default function TrainingPage() {
@@ -48,8 +47,6 @@ export default function TrainingPage() {
           </p>
         </div>
       </section>
-
-      <ContactInfoBar />
 
       {/* Training Focus Areas */}
       <section className="py-20 bg-white">

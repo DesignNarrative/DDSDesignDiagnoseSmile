@@ -6,7 +6,6 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { CalendarDays, ArrowRight } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 
 interface BlogListClientProps {
   initialBlogs: any[];
@@ -17,9 +16,6 @@ export default function BlogListClient({ initialBlogs }: BlogListClientProps) {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Blog Grid Section (Entire Card Clickable) ── */}
       <section className="py-20 bg-[#FFF8EE]/30">

@@ -5,7 +5,6 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Clock, Mail } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 
 export default function TechnologyPage() {
   const techCards = [
@@ -68,9 +67,6 @@ export default function TechnologyPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Technology Grid Section ── */}
       <section className="py-20 bg-[#FFF8EE] border-t border-primary/5">

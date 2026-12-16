@@ -5,7 +5,6 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { CheckCircle2 } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
@@ -81,9 +80,6 @@ export default function OralSurgeryPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Overview Section (Text Right, Image Left) ── */}
       <section className="py-20 bg-[#FFF8EE]/40">

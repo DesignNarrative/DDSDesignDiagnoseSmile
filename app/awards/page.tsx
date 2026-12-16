@@ -4,7 +4,6 @@ import React, { useRef } from "react";
 import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { Trophy, Award, Star } from "lucide-react";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import CTABanner from "@/components/sections/CTABanner";
 
 export default function AwardsPage() {
@@ -85,9 +84,6 @@ export default function AwardsPage() {
           </motion.div>
         </div>
       </section>
-
-      {/* ── 2. Contact Info Bar (18+ Years Experience, WhatsApp, Timings) ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Timeline Awards Section ── */}
       <section ref={ref} className="py-20 bg-[#FFF8EE]/30">

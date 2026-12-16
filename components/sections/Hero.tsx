@@ -38,7 +38,7 @@ export default function Hero() {
       </section>
 
       {/* ── PART 2: Dark Brown Contact & Info Bar ── */}
-      <ContactInfoBar showGoogleRating={false} />
+      <ContactInfoBar showGoogleRating />
     </div>
   );
 }

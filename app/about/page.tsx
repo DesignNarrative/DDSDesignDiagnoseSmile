@@ -5,7 +5,6 @@ import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { getImageSrc, getImageAlt, getImageTitle } from "@/lib/seo";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import CTABanner from "@/components/sections/CTABanner";
 
 export default function AboutPage() {
@@ -109,9 +108,6 @@ export default function AboutPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Dr. Priti Munde Profile Section ── */}
       <section className="py-20 bg-white">

@@ -6,7 +6,6 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown, ShieldCheck, Zap, Heart } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function InvisalignPage() {
@@ -112,9 +111,6 @@ export default function InvisalignPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Core Features Section (No Wires. No Brackets.) ── */}
       <section className="py-20 bg-white">

@@ -8,7 +8,7 @@ interface ContactInfoBarProps {
   showGoogleRating?: boolean;
 }
 
-export default function ContactInfoBar({ showGoogleRating = true }: ContactInfoBarProps) {
+export default function ContactInfoBar({ showGoogleRating = false }: ContactInfoBarProps) {
   return (
     <section className="bg-[#380920] text-white py-6 md:py-8 border-t border-white/5 z-10 relative shadow-md">
       

@@ -6,7 +6,6 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Play } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 
 export default function GalleryPage() {
   const [mediaType, setMediaType] = useState<"photos" | "videos">("photos");
@@ -90,9 +89,6 @@ export default function GalleryPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Main Gallery Grid Section (Photos & Videos Toggle) ── */}
       <section className="py-20 bg-[#FFF8EE]/30">

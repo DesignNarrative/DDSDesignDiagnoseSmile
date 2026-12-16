@@ -5,7 +5,6 @@ import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
@@ -73,9 +72,6 @@ export default function DentalImplantsPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Intro Section (Image Left, Text Right) ── */}
       <section className="py-20 bg-white">

@@ -8,7 +8,6 @@ import BeforeAfterSlider from "@/components/ui/BeforeAfterSlider";
 import FAQAccordion from "@/components/ui/FAQAccordion";
 import RelatedTreatments from "@/components/sections/RelatedTreatments";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 
 export default function CosmeticDentistryPage() {
   const ref = useRef(null);
@@ -106,9 +105,6 @@ export default function CosmeticDentistryPage() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* ── 2. Contact Info Bar ── */}
-      <ContactInfoBar />
 
       {/* ── 3. Intro Section (Image Left, Text Right) ── */}
       <section className="py-20 bg-white">

@@ -6,7 +6,6 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Clock, Mail } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
-import ContactInfoBar from "@/components/sections/ContactInfoBar";
 import RelatedTreatments from "@/components/sections/RelatedTreatments";
 
 export default function PediatricDentistry() {
@@ -77,9 +76,6 @@ export default function PediatricDentistry() {
 
   return (
     <div className="flex flex-col min-h-screen">
-
-      {/* 2. Contact Info Bar */}
-      <ContactInfoBar />
 
       {/* 3. Overview Section */}
       <section className="py-20 bg-[#FFF8EE]">
