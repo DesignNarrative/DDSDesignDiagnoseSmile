@@ -72,17 +72,17 @@ export default function Home() {
       {/* 3. Stats counter bar */}
       <StatsBar />
 
-      {/* 4. High-End Technology cards */}
+      {/* 4. Patient testimonials */}
+      <Testimonials />
+
+      {/* 5. High-End Technology cards */}
       <TechSection />
 
-      {/* 5. Full-width virtual tour banner */}
+      {/* 6. Full-width virtual tour banner */}
       <VirtualTourBanner />
 
-      {/* 6. 2-column FAQ accordion */}
+      {/* 7. 2-column FAQ accordion */}
       <FAQSection />
-
-      {/* 7. Patient testimonials */}
-      <Testimonials />
 
       {/* 8. CTA Banner */}
       <CTABanner />

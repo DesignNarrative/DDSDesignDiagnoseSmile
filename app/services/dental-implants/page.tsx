@@ -2,7 +2,6 @@
 
 import React, { useRef } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
@@ -122,16 +121,6 @@ export default function DentalImplantsPage() {
             <p className="font-instrument text-text-dark text-sm md:text-base leading-relaxed">
               Dental implants are titanium posts that are surgically placed into the jawbone to replace missing tooth roots. Once integrated with the bone, they provide a stable foundation for crowns, bridges, or dentures, offering the look, feel, and function of natural teeth.
             </p>
-
-            <div className="pt-2">
-              <Link href="/book">
-                <button
-                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument text-sm font-semibold px-8 py-3 rounded-[12px] transition-all duration-200 shadow-md hover:scale-[1.02]"
-                >
-                  Book an Appointment
-                </button>
-              </Link>
-            </div>
           </motion.div>
 
         </div>

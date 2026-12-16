@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
@@ -120,16 +119,6 @@ export default function GumAestheticCarePage() {
             <p className="font-instrument text-text-dark text-sm md:text-base leading-relaxed">
               Gum &amp; Aesthetic Gum Care focuses on the prevention, diagnosis, and treatment of gum diseases while enhancing the appearance of your gums. Whether you're experiencing bleeding gums, gum recession, or an uneven gum line, our personalized treatments help restore both oral health and smile aesthetics.
             </p>
-
-            <div className="pt-2">
-              <Link href="/book">
-                <button
-                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument text-sm font-semibold px-8 py-3 rounded-[12px] transition-all duration-200 shadow-md hover:scale-[1.02]"
-                >
-                  Book an Appointment
-                </button>
-              </Link>
-            </div>
           </motion.div>
 
         </div>

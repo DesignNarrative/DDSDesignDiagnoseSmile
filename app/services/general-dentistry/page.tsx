@@ -2,7 +2,6 @@
 
 import React, { useRef } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion, useInView } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2 } from "lucide-react";
 import FAQAccordion from "@/components/ui/FAQAccordion";
@@ -98,16 +97,6 @@ export default function GeneralDentistryPage() {
             <p className="font-instrument text-text-dark text-sm md:text-base leading-relaxed">
               Our general dentistry services focus on the prevention, diagnosis, and treatment of a wide range of oral health issues. Whether you&apos;re coming in for a routine check-up or seeking relief from dental pain, our experienced team is here to help you maintain a healthy, confident smile.
             </p>
-
-            <div className="pt-2">
-              <Link href="/book">
-                <button
-                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument text-sm font-semibold px-8 py-3 rounded-[12px] transition-all duration-200 shadow-md hover:scale-[1.02]"
-                >
-                  Book an Appointment
-                </button>
-              </Link>
-            </div>
           </motion.div>
 
         </div>

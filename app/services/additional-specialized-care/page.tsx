@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
@@ -123,16 +122,6 @@ export default function AdditionalSpecializedCarePage() {
             <p className="font-instrument text-text-dark text-sm md:text-base leading-relaxed">
               We believe exceptional dental care goes beyond routine treatments. Our specialized services combine advanced technology with personalized care to deliver comfortable, precise, and efficient treatment experiences tailored to your unique needs.
             </p>
-
-            <div className="pt-2">
-              <Link href="/book">
-                <button
-                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument text-sm font-semibold px-8 py-3 rounded-[12px] transition-all duration-200 shadow-md hover:scale-[1.02]"
-                >
-                  Book an Appointment
-                </button>
-              </Link>
-            </div>
           </motion.div>
 
         </div>

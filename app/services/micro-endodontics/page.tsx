@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Clock, Mail, CheckCircle2, ChevronDown } from "lucide-react";
 import CTABanner from "@/components/sections/CTABanner";
@@ -119,16 +118,6 @@ export default function MicroEndodonticsPage() {
             <p className="font-instrument text-text-dark text-sm md:text-base leading-relaxed">
               Micro-Endodontics, commonly known as Root Canal Treatment (RCT), is an advanced procedure that treats infected or damaged tooth pulp while preserving your natural tooth. Using magnification, modern imaging, and precision techniques, we deliver comfortable, predictable, and minimally invasive treatment.
             </p>
-
-            <div className="pt-2">
-              <Link href="/book">
-                <button
-                  className="bg-[#380920] hover:bg-[#380920]/90 text-white font-instrument text-sm font-semibold px-8 py-3 rounded-[12px] transition-all duration-200 shadow-md hover:scale-[1.02]"
-                >
-                  Book an Appointment
-                </button>
-              </Link>
-            </div>
           </motion.div>
 
         </div>
