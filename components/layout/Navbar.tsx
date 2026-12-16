@@ -9,8 +9,7 @@ import { ChevronDown, ChevronRight, Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [isServicesOpen, setIsServicesOpen] = useState(false);
-  const [isTechOpen, setIsTechOpen] = useState(false);
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
 
@@ -30,8 +29,7 @@ export default function Navbar() {
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setIsOpen(false);
-    setIsServicesOpen(false);
-    setIsTechOpen(false);
+    setOpenDropdown(null);
   }, [pathname]);
 
   const servicesDropdown = [
@@ -47,12 +45,17 @@ export default function Navbar() {
     { name: "Additional Specialized Care", href: "/services/additional-specialized-care" },
   ];
 
+  const mediaDropdown = [
+    { name: "Gallery", href: "/gallery" },
+    { name: "Awards", href: "/awards" },
+  ];
+
   const navLinks = [
     { name: "ABOUT US", href: "/about" },
     { name: "TREATMENTS", href: "/services", dropdown: servicesDropdown },
     { name: "TECHNOLOGY", href: "/technology" },
-    { name: "GALLERY", href: "/gallery" },
-    { name: "AWARDS", href: "/awards" },
+    { name: "MEDIA", href: "/gallery", dropdown: mediaDropdown },
+    { name: "TRAINING", href: "/training" },
     { name: "CONTACT", href: "/contact" },
   ];
 
@@ -77,16 +80,14 @@ export default function Navbar() {
         <nav className="hidden lg:flex items-center space-x-8">
           {navLinks.map((link) => {
             if (link.dropdown) {
-              const isService = link.name === "TREATMENTS";
-              const isOpenDropdown = isService ? isServicesOpen : isTechOpen;
-              const setOpenDropdown = isService ? setIsServicesOpen : setIsTechOpen;
+              const isOpenDropdown = openDropdown === link.name;
 
               return (
                 <div
                   key={link.name}
                   className="relative"
-                  onMouseEnter={() => setOpenDropdown(true)}
-                  onMouseLeave={() => setOpenDropdown(false)}
+                  onMouseEnter={() => setOpenDropdown(link.name)}
+                  onMouseLeave={() => setOpenDropdown(null)}
                 >
                   <Link 
                     href={link.href}
@@ -194,14 +195,12 @@ export default function Navbar() {
             <div className="px-6 py-4 flex flex-col space-y-4">
               {navLinks.map((link) => {
                 if (link.dropdown) {
-                  const isService = link.name === "TREATMENTS";
-                  const isDropOpen = isService ? isServicesOpen : isTechOpen;
-                  const setDropOpen = isService ? setIsServicesOpen : setIsTechOpen;
+                  const isDropOpen = openDropdown === link.name;
 
                   return (
                     <div key={link.name} className="flex flex-col space-y-2">
                       <button
-                        onClick={() => setDropOpen(!isDropOpen)}
+                        onClick={() => setOpenDropdown(isDropOpen ? null : link.name)}
                         className="flex items-center justify-between font-montserrat font-semibold text-sm text-white py-2"
                       >
                         <span>{link.name}</span>
