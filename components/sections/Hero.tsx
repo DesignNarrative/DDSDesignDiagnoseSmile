@@ -16,7 +16,7 @@ export default function Hero() {
         <div className="absolute inset-0 z-0">
           {/* Mobile view banner */}
           <video
-            src="/images/Videos/Mobile.mp4"
+            src="/images/Videos/dental specilists in shivaji nagar.mp4"
             aria-label="DDS Dental Clinic Mobile Banner"
             autoPlay
             loop
@@ -26,7 +26,7 @@ export default function Hero() {
           />
           {/* Desktop/Tablet view banner */}
           <video
-            src="/images/Videos/PC 8.7 MB.mp4"
+            src="/images/Videos/dental specilists in pune.mp4"
             aria-label="DDS Dental Clinic Desktop Banner"
             autoPlay
             loop
